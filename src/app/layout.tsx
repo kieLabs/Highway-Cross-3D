@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import './globals.css';
+import './global.css';
 
 const SITE_URL = 'https://play.gamerkie.com/highway-cross-3d';
 
