@@ -1,4 +1,4 @@
-import GameLoader from '@/components/GameLoader';
+import GameLoader from '../components/GameLoader';
 
 const SITE_URL = 'https://play.gamerkie.com/highway-cross-3d';
 
